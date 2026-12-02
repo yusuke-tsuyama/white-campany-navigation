@@ -37,16 +37,16 @@ export default function PrivacyPage() {
       <div style={{ position: "sticky", top: 0, backgroundColor: "#fff", borderBottom: "1px solid #f1f5f9", padding: "16px 20px 12px", zIndex: 10 }}>
         <h1 style={{ fontSize: 17, fontWeight: 700, margin: "0 0 4px" }}>プライバシーポリシー</h1>
         <p style={{ fontSize: 15, color: "#94a3b8", margin: 0 }}>ホワイト企業ナビ</p>
-        <p style={{ fontSize: 11, color: "#cbd5e1", margin: "2px 0 0" }}>provided by 合同会社リベルダード</p>
+        <p style={{ fontSize: 11, color: "#cbd5e1", margin: "2px 0 0" }}>provided by YUSUKE TSUYAMA</p>
       </div>
 
       <div style={{ padding: "20px 20px 0" }}>
-        <p style={{ fontSize: 12, color: "#94a3b8", margin: "0 0 24px" }}>最終更新日：2026年6月21日</p>
+        <p style={{ fontSize: 12, color: "#94a3b8", margin: "0 0 24px" }}>最終更新日：2026年12月2日</p>
 
         <section style={{ marginBottom: 24 }}>
           <h2 style={{ fontSize: 15, fontWeight: 700, color: "#1e293b", margin: "0 0 8px" }}>1. はじめに</h2>
           <p style={{ fontSize: 13, lineHeight: 1.8, color: "#334155", margin: 0 }}>
-            合同会社リベルダード（以下「運営者」）は、「ホワイト企業ナビ」（以下「本サービス」）をご利用いただくにあたって取得する情報の取り扱いについて、このプライバシーポリシーで説明します。
+            YUSUKE TSUYAMA（以下「運営者」）は、「ホワイト企業ナビ」（以下「本サービス」）をご利用いただくにあたって取得する情報の取り扱いについて、このプライバシーポリシーで説明します。
           </p>
         </section>
 
@@ -163,8 +163,8 @@ export default function PrivacyPage() {
           <h2 style={{ fontSize: 15, fontWeight: 700, color: "#1e293b", margin: "0 0 8px" }}>お問い合わせ</h2>
           <p style={{ fontSize: 13, lineHeight: 1.8, color: "#334155", margin: 0 }}>
             個人情報の取り扱いに関するお問い合わせは、下記までご連絡ください。{"\n"}
-            合同会社リベルダード{"\n"}
-            メール：info@liberdade.sakura.ne.jp
+            運営者：YUSUKE TSUYAMA（個人）{"\n"}
+            メール：tsuyama1208@gmail.com
           </p>
         </section>
 
