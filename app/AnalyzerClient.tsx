@@ -35,6 +35,7 @@ const TUTORIAL_STEPS = [
 ];
 
 const TERMS = `第1条（サービスの目的）
+本サービスは、YUSUKE TSUYAMA（以下「運営者」）が個人として制作・運営するサービスです。
 本サービスは、公開情報およびユーザーが入力した情報をもとに、企業に関する傾向や参考情報を提供し、転職等における意思決定を支援することを目的とします。
 本サービスは、特定の企業の安全性、優良性、違法性等を保証・断定するものではありません。
 
@@ -75,10 +76,10 @@ const TERMS = `第1条（サービスの目的）
 
 第8条（お問い合わせ）
 本規約に関するお問い合わせは下記までご連絡ください。
-合同会社リベルダード
-メール：info@liberdade.sakura.ne.jp
+運営者：YUSUKE TSUYAMA（個人）
+メール：tsuyama1208@gmail.com
 
-最終更新日：2026年6月21日`;
+最終更新日：2026年12月2日`;
 
 
 function friendlyError(raw: string): string {
@@ -138,7 +139,7 @@ function Splash() {
       <div style={{ marginBottom: 20 }}><img src="/app-icon.png" alt="icon" style={{ width: 160, height: 160, borderRadius: 36 }} /></div>
       <h1 style={{ fontSize: 22, fontWeight: 700, color: "#1e293b", margin: "0 0 8px", textAlign: "center" }}>ホワイト企業ナビ</h1>
       <p style={{ fontSize: 16, color: "#94a3b8", margin: 0, textAlign: "center", padding: "0 16px" }}>口コミ情報と決算資料をもとに<br/>企業を分析する転職支援ツール</p>
-          <p style={{ fontSize: 11, color: "#cbd5e1", margin: "8px 0 0", textAlign: "center" }}>provided by 合同会社リベルダード</p>
+          <p style={{ fontSize: 11, color: "#cbd5e1", margin: "8px 0 0", textAlign: "center" }}>provided by YUSUKE TSUYAMA</p>
     </div>
   );
 }
@@ -156,7 +157,7 @@ function TermsModal({ onAgree, buttonText = "次へ", requireScroll = true }: { 
         <div style={{ padding: "20px 20px 12px", borderBottom: "1px solid #f1f5f9" }}>
           <h2 style={{ fontSize: 17, fontWeight: 700, margin: "0 0 4px" }}>利用規約</h2>
           <p style={{ fontSize: 15, color: "#94a3b8", margin: 0 }}>ホワイト企業ナビ</p>
-            <p style={{ fontSize: 11, color: "#cbd5e1", margin: "2px 0 0" }}>provided by 合同会社リベルダード</p>
+            <p style={{ fontSize: 11, color: "#cbd5e1", margin: "2px 0 0" }}>provided by YUSUKE TSUYAMA</p>
         </div>
         <div onScroll={handleScroll} style={{ flex: 1, overflowY: "auto", padding: "16px 20px" }}>
           <p style={{ fontSize: 13, lineHeight: 1.8, color: "#334155", whiteSpace: "pre-wrap", margin: 0 }}>{TERMS}</p>
@@ -177,13 +178,13 @@ function PrivacyModal({ onAgree, isFirstVisit }: { onAgree: () => void; isFirstV
         <div style={{ padding: "20px 20px 12px", borderBottom: "1px solid #f1f5f9" }}>
           <h2 style={{ fontSize: 17, fontWeight: 700, margin: "0 0 4px" }}>プライバシーポリシー</h2>
           <p style={{ fontSize: 15, color: "#94a3b8", margin: 0 }}>ホワイト企業ナビ</p>
-          <p style={{ fontSize: 11, color: "#cbd5e1", margin: "2px 0 0" }}>provided by 合同会社リベルダード</p>
+          <p style={{ fontSize: 11, color: "#cbd5e1", margin: "2px 0 0" }}>provided by YUSUKE TSUYAMA</p>
         </div>
         <div style={{ flex: 1, overflowY: "auto", padding: "16px 20px" }}>
-          <p style={{ fontSize: 12, color: "#94a3b8", margin: "0 0 16px" }}>最終更新日：2026年6月21日</p>
+          <p style={{ fontSize: 12, color: "#94a3b8", margin: "0 0 16px" }}>最終更新日：2026年12月2日</p>
           <section style={{ marginBottom: 16 }}>
             <h3 style={{ fontSize: 13, fontWeight: 700, color: "#1e293b", margin: "0 0 6px" }}>1. はじめに</h3>
-            <p style={{ fontSize: 12, lineHeight: 1.8, color: "#334155", margin: 0 }}>合同会社リベルダードは、「ホワイト企業ナビ」をご利用いただくにあたって取得する情報の取り扱いについて、このプライバシーポリシーで説明します。</p>
+            <p style={{ fontSize: 12, lineHeight: 1.8, color: "#334155", margin: 0 }}>YUSUKE TSUYAMA（以下「運営者」）は、「ホワイト企業ナビ」をご利用いただくにあたって取得する情報の取り扱いについて、このプライバシーポリシーで説明します。</p>
           </section>
           <section style={{ marginBottom: 16 }}>
             <h3 style={{ fontSize: 13, fontWeight: 700, color: "#1e293b", margin: "0 0 6px" }}>2. 取得する情報</h3>
@@ -248,7 +249,7 @@ function PrivacyModal({ onAgree, isFirstVisit }: { onAgree: () => void; isFirstV
           </section>
           <section>
             <h3 style={{ fontSize: 13, fontWeight: 700, color: "#1e293b", margin: "0 0 6px" }}>お問い合わせ</h3>
-            <p style={{ fontSize: 12, lineHeight: 1.8, color: "#334155", margin: 0 }}>{"合同会社リベルダード\nメール：info@liberdade.sakura.ne.jp"}</p>
+            <p style={{ fontSize: 12, lineHeight: 1.8, color: "#334155", margin: 0 }}>{"運営者：YUSUKE TSUYAMA（個人）\nメール：tsuyama1208@gmail.com"}</p>
           </section>
         </div>
         <div style={{ padding: "12px 20px 20px", borderTop: "1px solid #f1f5f9" }}>
@@ -739,7 +740,7 @@ export default function AnalyzerClient({ userId }: { userId: string | null }) {
           <button onClick={() => setPhase("terms")} style={{ fontSize: 12, color: "#94a3b8", background: "none", border: "none", cursor: "pointer", textDecoration: "underline", padding: 0 }}>利用規約</button>
           <button onClick={() => setPhase("privacy")} style={{ fontSize: 12, color: "#94a3b8", background: "none", border: "none", cursor: "pointer", textDecoration: "underline", padding: 0 }}>プライバシーポリシー</button>
         </div>
-        <p style={{ fontSize: 11, color: "#94a3b8", margin: "10px 0 0", textAlign: "center" }}>provided by 合同会社リベルダード</p>
+        <p style={{ fontSize: 11, color: "#94a3b8", margin: "10px 0 0", textAlign: "center" }}>provided by YUSUKE TSUYAMA</p>
       </main>
     </>
   );
