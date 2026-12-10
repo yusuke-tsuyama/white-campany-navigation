@@ -164,7 +164,7 @@ export default function PrivacyPage() {
           <p style={{ fontSize: 13, lineHeight: 1.8, color: "#334155", margin: 0 }}>
             個人情報の取り扱いに関するお問い合わせは、下記までご連絡ください。{"\n"}
             運営者：YUSUKE TSUYAMA（個人）{"\n"}
-            メール：tsuyama1208@gmail.com
+            メール：la-promenade@hotmail.co.jp
           </p>
         </section>
 
