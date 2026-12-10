@@ -77,7 +77,7 @@ const TERMS = `第1条（サービスの目的）
 第8条（お問い合わせ）
 本規約に関するお問い合わせは下記までご連絡ください。
 運営者：YUSUKE TSUYAMA（個人）
-メール：tsuyama1208@gmail.com
+メール：la-promenade@hotmail.co.jp
 
 最終更新日：2026年12月2日`;
 
@@ -249,7 +249,7 @@ function PrivacyModal({ onAgree, isFirstVisit }: { onAgree: () => void; isFirstV
           </section>
           <section>
             <h3 style={{ fontSize: 13, fontWeight: 700, color: "#1e293b", margin: "0 0 6px" }}>お問い合わせ</h3>
-            <p style={{ fontSize: 12, lineHeight: 1.8, color: "#334155", margin: 0 }}>{"運営者：YUSUKE TSUYAMA（個人）\nメール：tsuyama1208@gmail.com"}</p>
+            <p style={{ fontSize: 12, lineHeight: 1.8, color: "#334155", margin: 0 }}>{"運営者：YUSUKE TSUYAMA（個人）\nメール：la-promenade@hotmail.co.jp"}</p>
           </section>
         </div>
         <div style={{ padding: "12px 20px 20px", borderTop: "1px solid #f1f5f9" }}>
